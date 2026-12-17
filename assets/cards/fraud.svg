@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-label="Bank Account Fraud Signals: 0.894 test ROC-AUC, tuned XGBoost">
+<style>
+.scan{animation:scan 4.5s ease-in-out infinite}
+@keyframes scan{0%{transform:translateX(-160px)}60%,100%{transform:translateX(640px)}}
+.dot{animation:blink 2s ease-in-out infinite}@keyframes blink{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.scan,.dot{animation:none}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b241b"/><stop offset=".65" stop-color="#081c15"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#5cffb5" stop-opacity="0"/><stop offset=".5" stop-color="#5cffb5" stop-opacity=".07"/><stop offset="1" stop-color="#5cffb5" stop-opacity="0"/></linearGradient>
+<clipPath id="r"><rect width="600" height="320" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="600" height="320" fill="url(#bg)"/>
+<rect class="scan" width="140" height="320" fill="url(#sh)"/>
+</g>
+<rect x=".75" y=".75" width="598.5" height="318.5" rx="19.5" fill="none" stroke="#17392d" stroke-width="1.5"/>
+<g font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">
+<circle class="dot" cx="42" cy="47" r="5" fill="#5cffb5"/>
+<text x="56" y="52" font-size="15" fill="#7fe0b8">Fraud detection</text>
+<text x="36" y="96" font-size="26" font-weight="700" fill="#eaf7f1">Bank Account Fraud Signals</text>
+<text x="36" y="172" font-size="52" font-weight="800" fill="#5cffb5" letter-spacing="-1">0.894</text>
+<text x="36" y="208" font-size="18" fill="#9dbfb1">test ROC-AUC, tuned XGBoost</text>
+<rect x="36" y="262" width="81" height="28" rx="14" fill="none" stroke="#17392d" stroke-width="1.5"/><text x="76.5" y="281" font-size="14" fill="#eaf7f1" text-anchor="middle">XGBoost</text><rect x="125" y="262" width="120" height="28" rx="14" fill="none" stroke="#17392d" stroke-width="1.5"/><text x="185" y="281" font-size="14" fill="#eaf7f1" text-anchor="middle">scikit-learn</text><rect x="253" y="262" width="57" height="28" rx="14" fill="none" stroke="#17392d" stroke-width="1.5"/><text x="281.5" y="281" font-size="14" fill="#eaf7f1" text-anchor="middle">Dash</text><rect x="318" y="262" width="73" height="28" rx="14" fill="none" stroke="#17392d" stroke-width="1.5"/><text x="354.5" y="281" font-size="14" fill="#eaf7f1" text-anchor="middle">Plotly</text>
+<circle cx="552" cy="48" r="18" fill="none" stroke="#17392d" stroke-width="1.5"/>
+<path d="M545 55 L559 41 M549 41 H559 V51" stroke="#7fe0b8" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
