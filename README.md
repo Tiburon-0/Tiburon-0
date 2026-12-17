@@ -6,6 +6,7 @@
 <p align="center">
   <a href="https://tiburon-0.github.io"><img src="https://img.shields.io/badge/Portfolio-5cffb5?style=for-the-badge&logoColor=04110d" alt="Portfolio" /></a>
   <a href="https://tiburon-0.github.io/resume.html"><img src="https://img.shields.io/badge/Résumé-7fe0b8?style=for-the-badge" alt="Résumé" /></a>
+  <a href="https://tiburon-0.github.io/#ask"><img src="https://img.shields.io/badge/Ask_my_résumé-AI_chat-5cffb5?style=for-the-badge&labelColor=04110d" alt="Ask my résumé: AI chat" /></a>
   <a href="https://www.linkedin.com/in/terry-h-4521b4168/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
