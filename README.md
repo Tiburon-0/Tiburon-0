@@ -81,7 +81,7 @@
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tiburon-0&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&border_radius=16&bg_color=04110d&title_color=7fe0b8&icon_color=5cffb5&text_color=eaf7f1&ring_color=5cffb5" alt="GitHub stats" />
+  <img height="165" src="https://raw.githubusercontent.com/Tiburon-0/Tiburon-0/output/stats.svg" alt="GitHub activity over the last 12 months" />
   <img height="165" src="https://streak-stats.demolab.com?user=Tiburon-0&hide_border=true&border_radius=16&background=04110D&ring=5CFFB5&fire=5CFFB5&currStreakNum=EAF7F1&sideNums=EAF7F1&currStreakLabel=7FE0B8&sideLabels=9DBFB1&dates=9DBFB1&stroke=17392D" alt="Contribution streak" />
 </p>
 
